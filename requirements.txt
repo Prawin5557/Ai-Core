@@ -1,0 +1,7 @@
+fastapi==0.111.3
+uvicorn==0.25.2
+redis==5.1.1
+scikit-learn==1.5.2
+numpy==1.26.5
+pydantic==2.10.13
+python-dotenv==1.0.1
